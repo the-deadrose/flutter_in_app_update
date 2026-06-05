@@ -1,6 +1,6 @@
 [![pub package](https://img.shields.io/pub/v/in_app_update_plus.svg)](https://pub.dev/packages/in_app_update_plus)
 
-Maintained by [Jonas Bark](https://twitter.com/boni2k)
+Maintained by [Bishal Shrestha](https://bishalshrestha554.com.np/)
 
 # in_app_update_plus
 
